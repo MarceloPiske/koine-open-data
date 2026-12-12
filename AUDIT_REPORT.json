@@ -1,0 +1,457 @@
+{
+  "generatedAt": "2026-12-12T21:29:27.387Z",
+  "dictionaries": {
+    "DICIONARIO_KOINE_2026.json": {
+      "entries": 5523,
+      "keysFound": [
+        "ID",
+        "LEXICAL_FORM",
+        "TRANSLITERATED_LEXICAL_FORM",
+        "PART_OF_SPEECH",
+        "MORPHOLOGY_INFO",
+        "FREQUENCY_NT",
+        "SEMANTIC_FIELD",
+        "SHORT_GLOSS",
+        "DEFINITION",
+        "SENSES",
+        "USAGE",
+        "THAYER"
+      ],
+      "bdagKeyCount": 0,
+      "bdagNonEmptyCount": 0,
+      "protectedTermMentionsSample": []
+    },
+    "DICIONARIO_KOINE_2026_EN.json": {
+      "entries": 5523,
+      "keysFound": [
+        "ID",
+        "LEXICAL_FORM",
+        "TRANSLITERATED_LEXICAL_FORM",
+        "PART_OF_SPEECH",
+        "MORPHOLOGY_INFO",
+        "FREQUENCY_NT",
+        "SEMANTIC_FIELD",
+        "SHORT_GLOSS",
+        "DEFINITION",
+        "SENSES",
+        "USAGE",
+        "THAYER"
+      ],
+      "bdagKeyCount": 0,
+      "bdagNonEmptyCount": 0,
+      "protectedTermMentionsSample": [
+        {
+          "id": "g288",
+          "key": "SHORT_GLOSS",
+          "snippet": "vine, grapevine"
+        },
+        {
+          "id": "g288",
+          "key": "SENSES",
+          "snippet": "[\"1. The literal grapevine, a plant cultivated for the production of grapes (Rev 14:18).\",\"2. Metaphorical use of Christ as the true vine an"
+        },
+        {
+          "id": "g288",
+          "key": "USAGE",
+          "snippet": "vine, grapevine"
+        },
+        {
+          "id": "g288",
+          "key": "THAYER",
+          "snippet": "{\"pt\":\"Refere-se à planta da videira que produz uvas, frequentemente usada no Novo Testamento como metáfora agrícola e espiritual para descr"
+        },
+        {
+          "id": "g289",
+          "key": "SHORT_GLOSS",
+          "snippet": "vine-grower, farmer"
+        },
+        {
+          "id": "g289",
+          "key": "USAGE",
+          "snippet": "vine-grower, farmer"
+        },
+        {
+          "id": "g1009",
+          "key": "DEFINITION",
+          "snippet": "A natural grouping of vine fruits attached to the same peduncle."
+        },
+        {
+          "id": "g1009",
+          "key": "SENSES",
+          "snippet": "[\"1. A cluster of ripe grapes ready for harvest on the vine (Rev 14:18).\"]"
+        },
+        {
+          "id": "g1009",
+          "key": "THAYER",
+          "snippet": "{\"pt\":\"Agrupamento natural de frutos da videira presos a um mesmo pedúnculo. 1. Cacho de uvas maduras pronto para a colheita na videira (Ap "
+        },
+        {
+          "id": "g2508",
+          "key": "SENSES",
+          "snippet": "[\"1. To purify or cleanse spiritually.\",\"2. To prune branches of a vine to bear more fruit (John 15:2).\"]"
+        },
+        {
+          "id": "g2508",
+          "key": "THAYER",
+          "snippet": "{\"pt\":\"Tornar algo limpo, purificar de impurezas ou podar brotos supérfluos de plantas para frutificação. 1. Purificar ou limpar espiritualm"
+        },
+        {
+          "id": "g2814",
+          "key": "SHORT_GLOSS",
+          "snippet": "branch, twig, vine-branch"
+        },
+        {
+          "id": "g2814",
+          "key": "DEFINITION",
+          "snippet": "Refers to a flexible and fruitful branch, especially the shoot of a vine, which depends directly on the trunk to bear fruit."
+        },
+        {
+          "id": "g2814",
+          "key": "SENSES",
+          "snippet": "[\"1. The branch or shoot of a vine that needs to be attached to the vine to bear fruit (John 15:2-6).\"]"
+        },
+        {
+          "id": "g2814",
+          "key": "USAGE",
+          "snippet": "branch, twig, vine-branch"
+        }
+      ]
+    },
+    "DICIONARIO_KOINE_2026_ES.json": {
+      "entries": 5523,
+      "keysFound": [
+        "ID",
+        "LEXICAL_FORM",
+        "TRANSLITERATED_LEXICAL_FORM",
+        "PART_OF_SPEECH",
+        "MORPHOLOGY_INFO",
+        "FREQUENCY_NT",
+        "SEMANTIC_FIELD",
+        "SHORT_GLOSS",
+        "DEFINITION",
+        "SENSES",
+        "USAGE",
+        "THAYER"
+      ],
+      "bdagKeyCount": 0,
+      "bdagNonEmptyCount": 0,
+      "protectedTermMentionsSample": []
+    },
+    "DICIONARIO_KOINE_2026_DE.json": {
+      "entries": 5523,
+      "keysFound": [
+        "ID",
+        "LEXICAL_FORM",
+        "TRANSLITERATED_LEXICAL_FORM",
+        "PART_OF_SPEECH",
+        "MORPHOLOGY_INFO",
+        "FREQUENCY_NT",
+        "SEMANTIC_FIELD",
+        "SHORT_GLOSS",
+        "DEFINITION",
+        "SENSES",
+        "USAGE",
+        "THAYER"
+      ],
+      "bdagKeyCount": 0,
+      "bdagNonEmptyCount": 0,
+      "protectedTermMentionsSample": [
+        {
+          "id": "g1092",
+          "key": "SHORT_GLOSS",
+          "snippet": "Landwirt, Bauer, Winzer"
+        },
+        {
+          "id": "g1092",
+          "key": "SENSES",
+          "snippet": "[\"1. Landwirt oder Bauer, der den Boden bestellt (2Tim 2,6; Jak 5,7).\",\"2. Winzer oder Pächter eines Weinbergs (Mt 21,33; Joh 15,1).\"]"
+        },
+        {
+          "id": "g1092",
+          "key": "USAGE",
+          "snippet": "Landwirt, Bauer, Winzer"
+        },
+        {
+          "id": "g1092",
+          "key": "THAYER",
+          "snippet": "{\"pt\":\"Aquele que cultiva a terra, cuida de plantações ou trabalha na agricultura e na viticultura. 1. Agricultor ou lavrador que cultiva a "
+        }
+      ]
+    },
+    "DICIONARIO_KOINE_2026_FR.json": {
+      "entries": 5523,
+      "keysFound": [
+        "ID",
+        "LEXICAL_FORM",
+        "TRANSLITERATED_LEXICAL_FORM",
+        "PART_OF_SPEECH",
+        "MORPHOLOGY_INFO",
+        "FREQUENCY_NT",
+        "SEMANTIC_FIELD",
+        "SHORT_GLOSS",
+        "DEFINITION",
+        "SENSES",
+        "USAGE",
+        "THAYER"
+      ],
+      "bdagKeyCount": 0,
+      "bdagNonEmptyCount": 0,
+      "protectedTermMentionsSample": []
+    },
+    "DICIONARIO_KOINE_2026_IT.json": {
+      "entries": 5523,
+      "keysFound": [
+        "ID",
+        "LEXICAL_FORM",
+        "TRANSLITERATED_LEXICAL_FORM",
+        "PART_OF_SPEECH",
+        "MORPHOLOGY_INFO",
+        "FREQUENCY_NT",
+        "SEMANTIC_FIELD",
+        "SHORT_GLOSS",
+        "DEFINITION",
+        "SENSES",
+        "USAGE",
+        "THAYER"
+      ],
+      "bdagKeyCount": 0,
+      "bdagNonEmptyCount": 0,
+      "protectedTermMentionsSample": []
+    },
+    "DICIONARIO_KOINE_2026_RU.json": {
+      "entries": 5523,
+      "keysFound": [
+        "ID",
+        "LEXICAL_FORM",
+        "TRANSLITERATED_LEXICAL_FORM",
+        "PART_OF_SPEECH",
+        "MORPHOLOGY_INFO",
+        "FREQUENCY_NT",
+        "SEMANTIC_FIELD",
+        "SHORT_GLOSS",
+        "DEFINITION",
+        "SENSES",
+        "USAGE",
+        "THAYER"
+      ],
+      "bdagKeyCount": 0,
+      "bdagNonEmptyCount": 0,
+      "protectedTermMentionsSample": []
+    }
+  },
+  "didache": {
+    "topLevelKeys": [
+      "title",
+      "chapters"
+    ],
+    "meta": {
+      "grc": "Διδαχὴ Κυρίου διὰ τῶν δώδεκα ἀποστόλων τοῖς ἔθνεσιν",
+      "pt": "Didaquê — O Ensino do Senhor aos Gentios pelos Doze Apóstolos (Séc. I)",
+      "en": "Didache — The Teaching of the Lord to the Gentiles by the Twelve Apostles (1st Cent.)"
+    },
+    "chapterCount": 16,
+    "scholarMentionsInFile": [],
+    "sampleDidache_1_1": "Ὁδοὶ δύο εἰσί, μία τῆς ζωῆς καὶ μία τοῦ θανάτου, διαφορὰ δὲ πολλὴ μεταξὺ",
+    "sampleDidache_1_3": "Τούτων δὲ τῶν λόγων ἡ διδαχή ἐστιν αὕτη: εὐλογεῖτε τοὺς καταρωμένους ὑμῖν καὶ προσεύχεσθε",
+    "sampleDidache_16_last": "τότε ὄψεται ὁ κόσμος τὸν κύριον ἐρχόμενον ἐπάνω τῶν νεφελῶν τοῦ οὐρανοῦ."
+  },
+  "apparatus": {
+    "editionsRemaining": [
+      "SBLGNT",
+      "TR",
+      "BYZ",
+      "WH"
+    ],
+    "originalVersesWithDeltas": 4039,
+    "finalVersesWithDeltas": 4005,
+    "removedDeltaEntries": 95,
+    "keptDeltaEntries": 8786,
+    "residualTHGNTorNA28Matches": 0
+  },
+  "semanticDomains": {
+    "totalEntries": 5523,
+    "distributionByField": {
+      "K01": 269,
+      "K18": 360,
+      "K16": 460,
+      "K19": 206,
+      "K12": 228,
+      "K08": 317,
+      "K07": 188,
+      "K04": 254,
+      "K10": 255,
+      "K02": 326,
+      "K14": 1100,
+      "K05": 182,
+      "K09": 133,
+      "K03": 429,
+      "K15": 201,
+      "K06": 163,
+      "K13": 251,
+      "K17": 169,
+      "K11": 32
+    },
+    "residualLouwNidaTextMatches": 0,
+    "allCodesMatchK01toK20": true
+  },
+  "alignment": {
+    "originalKeys": 1758,
+    "naaKeysRemoved": 879,
+    "remainingKeys": 879
+  },
+  "interlinearSample": {
+    "totalTokens": 138993,
+    "keys": [
+      "ID",
+      "VERSE_ID",
+      "CONTEXTUAL_FORM",
+      "TRANSLITERATED_CONTEXTUAL_FORM",
+      "MORPHOLOGY_ID",
+      "STRONGS_WORD_ID",
+      "ENGLISH"
+    ],
+    "sampleFirst3": [
+      {
+        "ID": 309933,
+        "VERSE_ID": 23146,
+        "CONTEXTUAL_FORM": "Βίβλος",
+        "TRANSLITERATED_CONTEXTUAL_FORM": "Biblos",
+        "MORPHOLOGY_ID": "N-NFS",
+        "STRONGS_WORD_ID": "g976",
+        "ENGLISH": "[The] book"
+      },
+      {
+        "ID": 309934,
+        "VERSE_ID": 23146,
+        "CONTEXTUAL_FORM": "γενέσεως",
+        "TRANSLITERATED_CONTEXTUAL_FORM": "geneseōs",
+        "MORPHOLOGY_ID": "N-GFS",
+        "STRONGS_WORD_ID": "g1078",
+        "ENGLISH": "of [the] genealogy"
+      },
+      {
+        "ID": 309935,
+        "VERSE_ID": 23146,
+        "CONTEXTUAL_FORM": "Ἰησοῦ",
+        "TRANSLITERATED_CONTEXTUAL_FORM": "Iēsou",
+        "MORPHOLOGY_ID": "N-GMS",
+        "STRONGS_WORD_ID": "g2424",
+        "ENGLISH": "of Jesus"
+      }
+    ]
+  },
+  "bibles": {
+    "BLIVRE": {
+      "verses": 7957,
+      "status": "OK (CC BY 3.0 BR)",
+      "sampleJohn1_1": "No princípio era a Palavra,  e a Palavra estava junto de Deus, e a Palavra era Deus."
+    },
+    "BIBLIA_ES_RV1909.json": {
+      "status": "VERIFIED_EXPORTED",
+      "label": "Reina-Valera 1909 (ES — PD)",
+      "sourceUrl": "https://api.getbible.net/v2/valera.json",
+      "sourceMeta": {
+        "translation": "Reina Valera (1909)",
+        "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+        "distribution_source": "http://www.BSReview.org"
+      },
+      "verses": 7955,
+      "sampleJohn1_1": "EN el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.",
+      "sampleMatt5_3": "Bienaventurados los pobres en espíritu: porque de ellos es el reino de los cielos."
+    },
+    "BIBLIA_DE_LUT1912.json": {
+      "status": "VERIFIED_EXPORTED",
+      "label": "Lutherbibel 1912 (DE — PD)",
+      "sourceUrl": "https://raw.githubusercontent.com/seven1m/open-bibles/master/deu-luther1912.osis.xml",
+      "sourceMeta": {
+        "format": "OSIS XML (seven1m/open-bibles)",
+        "distribution_license": "Public Domain"
+      },
+      "verses": 7956,
+      "sampleJohn1_1": "Im Anfang war das Wort, und das Wort war bei Gott, und Gott war das Wort.",
+      "sampleMatt5_3": "Selig sind, die da geistlich arm sind; denn das Himmelreich ist ihr."
+    },
+    "BIBLIA_FR_LSG1910.json": {
+      "status": "VERIFIED_EXPORTED",
+      "label": "Louis Segond 1910 (FR — PD)",
+      "sourceUrl": "https://api.getbible.net/v2/ls1910.json",
+      "sourceMeta": {
+        "translation": "Louis Segond (1910)",
+        "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+        "distribution_source": "https://concordance.bible/media/download/Sg1910-osis_v11n.zip"
+      },
+      "verses": 7956,
+      "sampleJohn1_1": "Au commencement était la Parole, et la Parole était avec Dieu, et la Parole était Dieu.",
+      "sampleMatt5_3": "Heureux les pauvres en esprit, car le royaume des cieux est à eux !"
+    },
+    "BIBLIA_IT_IRB20.json": {
+      "status": "VERIFIED_EXPORTED",
+      "label": "Riveduta 1920 (IT — PD)",
+      "sourceUrl": "https://api.getbible.net/v2/riveduta.json",
+      "sourceMeta": {
+        "translation": "Riveduta Bible (1927)",
+        "distribution_license": "Public Domain",
+        "distribution_source": "http://lasacrabibbiaelaconcordanza.lanuovavia.org/bibbiapdf3.pdf"
+      },
+      "verses": 7957,
+      "sampleJohn1_1": "Nel principio era la Parola, e la Parola era con Dio, e la Parola era Dio.",
+      "sampleMatt5_3": "Beati i poveri in ispirito, perché di loro è il regno de’ cieli."
+    },
+    "BIBLIA_RU_SYNOD.json": {
+      "status": "VERIFIED_EXPORTED",
+      "label": "Synodal 1876 (RU — PD)",
+      "sourceUrl": "https://api.getbible.net/v2/synodal.json",
+      "sourceMeta": {
+        "translation": "Synodal Translation (1876)",
+        "distribution_license": "Public Domain",
+        "distribution_source": "http://www.rbo.ru/reading/articles/show/?4&start=0 or http://www.patriarchia.ru/bible/mf"
+      },
+      "verses": 7952,
+      "sampleJohn1_1": "В начале было Слово, и Слово было у Бога, и Слово было Бог.",
+      "sampleMatt5_3": "Блаженны нищие духом, ибо их есть Царство Небесное."
+    },
+    "BIBLIA_PT_AA1911.json": {
+      "status": "VERIFIED_EXPORTED",
+      "label": "Almeida 1911 (PT — PD)",
+      "sourceUrl": "https://raw.githubusercontent.com/seven1m/open-bibles/master/por-arc1911.usfx.xml",
+      "sourceMeta": {
+        "format": "USFX XML (seven1m/open-bibles)",
+        "distribution_license": "Public Domain"
+      },
+      "verses": 7958,
+      "sampleJohn1_1": "No principio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.",
+      "sampleMatt5_3": "Bemaventurados os pobres de espirito, porque d’elles é o reino dos céus;"
+    }
+  },
+  "copiedFiles": [
+    "VERSE.json",
+    "BOOK_NAME.json",
+    "morphology_legend.json",
+    "REFERENCIAS.json",
+    "KOINE_MORPH_FAMILIES_2026.json",
+    "KOINE_SYNTAX_CLAUSES_2026.json",
+    "KOINE_NT_READINESS_2026.json",
+    "INTERLINEAR_WORD.json",
+    "GFSNeohellenic.ttf",
+    "DICIONARIO_KOINE_2026.json",
+    "DICIONARIO_KOINE_2026_EN.json",
+    "DICIONARIO_KOINE_2026_ES.json",
+    "DICIONARIO_KOINE_2026_DE.json",
+    "DICIONARIO_KOINE_2026_FR.json",
+    "DICIONARIO_KOINE_2026_IT.json",
+    "DICIONARIO_KOINE_2026_RU.json",
+    "KOINE_DIDACHE_2026.json",
+    "KOINE_APPARATUS_EDITIONS_2026.json",
+    "KOINE_SEMANTIC_DOMAINS_2026.json",
+    "ALINHAMENTO_EXEGESE.json",
+    "BLIVRE.json",
+    "BIBLIA_ES_RV1909.json",
+    "BIBLIA_DE_LUT1912.json",
+    "BIBLIA_FR_LSG1910.json",
+    "BIBLIA_IT_IRB20.json",
+    "BIBLIA_RU_SYNOD.json",
+    "BIBLIA_PT_AA1911.json",
+    "OFL.txt",
+    "LICENSES.md"
+  ]
+}
